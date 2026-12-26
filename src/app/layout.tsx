@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NO FILTER | Raw Juice",
-  description: "The Raw Truth.",
+  title: "No Filter Juice | Animated Fruit Juice Storefront",
+  description:
+    "Explore a fruit juice storefront concept with animated flavor discovery, product storytelling, and an interactive sample cart.",
+  openGraph: {
+    type: "website",
+    title: "No Filter Juice | Animated Fruit Juice Storefront",
+    description:
+      "A Next.js fruit juice website concept featuring animated product stories, flavor discovery, and a sample cart.",
+  },
+  twitter: {
+    card: "summary",
+    title: "No Filter Juice | Animated Fruit Juice Storefront",
+    description:
+      "A Next.js fruit juice website concept with animated product stories and flavor discovery.",
+  },
 };
 
 import Footer from "@/components/Footer";
