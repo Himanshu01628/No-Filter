@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# No Filter Juice — Animated Juice Storefront
 
-## Getting Started
+No Filter is a Next.js concept storefront for a fruit juice brand. The site pairs product and flavor discovery with animated brand storytelling, smooth page transitions, and a sample shopping cart.
 
-First, run the development server:
+## Features
+
+- Brand story, juice flavors, and product showcases
+- Scroll-based animation and interactive visual effects
+- Responsive navigation and reusable storefront components
+- Cart drawer and client-side cart state
+
+This is a front-end project prototype. It is not connected to a payment processor, inventory system, or fulfillment service.
+
+## Tech stack
+
+- Next.js App Router, React, and TypeScript
+- Three.js, React Three Fiber, and Drei
+- GSAP, Framer Motion, and Lenis
+- Tailwind CSS and custom CSS
+
+## Getting started
+
+Requirements: Node.js and npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). For a production build:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+- `src/app/` — pages and application layout
+- `src/components/` — brand, navigation, and shopping UI
+- `src/context/` — cart state
+- `src/animations/`, `src/scenes/`, and `src/effects/` — animation and 3D systems
+- `public/` — static assets
 
-To learn more about Next.js, take a look at the following resources:
+## Search visibility
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The Next.js metadata title and description are in `src/app/layout.tsx`. Tailor them to the live brand and content before publishing. A production domain, crawlable page content, and verified sitemap/robots configuration are needed for search engines to discover a deployed site; README content alone cannot guarantee Google rankings.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+No license file is currently provided. Contact the repository owner before reuse.
